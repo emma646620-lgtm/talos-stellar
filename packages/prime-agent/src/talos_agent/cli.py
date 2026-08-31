@@ -632,6 +632,8 @@ def diagnostics(json_output: bool):
     from talos_agent.payments.x402_signer import X402Signer
     from talos_agent.api_client import TalosAPIClient
 
+import utils.transport
+import utils.session
     settings = Settings()
     registry = AdapterRegistry()
 
